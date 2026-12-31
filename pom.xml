@@ -12,7 +12,7 @@
 	<url>http://www.danbecker.info/</url>
 
 	<properties>
-		<version.tika>3.2.2</version.tika>
+		<version.tika>3.3.2</version.tika>
 	</properties>
 
 	<dependencies>
